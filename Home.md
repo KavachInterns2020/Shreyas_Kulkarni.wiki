@@ -1,0 +1,1 @@
+This repo is about the library management system. It contains UseCase Diagaram, Sequence Diagram, Flowchart Diagram and ER diagram.
